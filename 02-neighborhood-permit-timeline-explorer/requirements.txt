@@ -1,0 +1,8 @@
+# Shared dependencies for all three projects.
+# Each project also has its own identical requirements.txt so it can be
+# installed and pushed independently if you split it into its own repo.
+
+streamlit>=1.36
+pandas>=2.2
+plotly>=5.22
+requests>=2.31

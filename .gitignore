@@ -1,0 +1,28 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Local data caches & databases (regenerated at runtime) ---
+**/data/*.csv
+**/data/*.db
+**/data/*.sqlite
+**/data/*.parquet
+**/data/*.json
+# keep the data/ folders themselves
+!**/data/.gitkeep
+
+# --- Secrets / config ---
+.env
+*.env
+.streamlit/secrets.toml
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
